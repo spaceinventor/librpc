@@ -194,7 +194,7 @@ int rpc_server_register(void) {
 
 int rpc_server_main(void) {
 
-    csp_socket_t sock = {};
+    csp_socket_t sock = {0};
     sock.opts = CSP_O_NONE;
     int res = csp_bind(&sock, CSP_PORT_RPC_SERVER);
     if (res == CSP_ERR_INVAL) return RPC_STATUS_ERR_INVALID;
